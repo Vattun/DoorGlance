@@ -50,6 +50,7 @@ For **Expected talkback host / camera IP**, enter the actual authorized talkback
    - Full-screen incoming-call access is needed for immediate video where Android permits it; notification-first mode does not require this.
    - Enable high-importance incoming-call notifications if prompted.
 6. Confirm the monitoring status reports that the monitor is listening. In **Settings**, allow suitable background battery use for DoorGlance if necessary for reliable monitoring. This may increase battery consumption.
+7. Configuration can easily be copied to other Android devices by the QR code.
 
 **External access** displays the external-access coming-later notice and is unavailable. Connection details are not preset and no server setup is included.
 
