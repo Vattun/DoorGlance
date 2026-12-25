@@ -12,8 +12,8 @@ DoorGlance brings your UniFi Protect doorbell video directly to your Android loc
 The application needs no Internet-facing port forwarding. **Do not expose Protect's API, RTSP(S) or camera audio ports to the Internet.** The app's local connection may work over other trusted routed networks, but remote access is not supported or tested in this release.
 
 ## 1. Install the APK
-1. Download latest release from here: https://github.com/Vattun/DoorGlance/releases/
-2. Install it on your Android phone
+1. Download latest release [here](https://github.com/Vattun/DoorGlance/releases/).
+2. Install it on your Android phone.
 
 No rooting or disabling Android security features is needed.
 
