@@ -72,6 +72,9 @@ For **Expected talkback host / camera IP**, enter the actual authorized talkback
 | Reboot monitoring fails | Unlock the phone once, check the boot switch, permissions and saved local configuration. |
 | Works on Wi-Fi but not mobile data | This is expected. External access will be added later. |
 
-**Physical verification:** test successful local setup. Android 14 and 15 compatibility is configured but has not yet been validated on physical hardware.
+## 6. Credits
+[ChatGPT](https://chatgpt.com/): For all vibe-coding
+
+**Physical verification:** Android 16 test successful on local setup. Android 14 and 15 compatibility is configured but has not yet been validated on physical hardware.
 
 Further reading: [UniFi Protect integration documentation](https://developer.ui.com/protect/), [Android 14 full-screen intent requirements](https://developer.android.com/about/versions/14/behavior-changes-14#secure-fsi).
