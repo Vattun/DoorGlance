@@ -1,0 +1,38 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'se.vattun.doorglance'
+  compileSdk 36
+  buildToolsVersion "36.0.0"
+  defaultConfig { applicationId 'se.vattun.doorglance'; minSdk 34; targetSdk 36; versionCode 15; versionName '1.0.9' }
+  // Signing is supplied privately by the owner/build environment; never commit signing secrets.
+  signingConfigs {
+    release {
+      def path = System.getenv('UNIDI_RELEASE_KEYSTORE')
+      if (path) {
+        storeFile file(path)
+        storePassword System.getenv('UNIDI_RELEASE_STORE_PASSWORD')
+        keyAlias 'unidi-release'
+        keyPassword System.getenv('UNIDI_RELEASE_KEY_PASSWORD')
+      }
+    }
+  }
+  buildTypes {
+    release {
+      debuggable false
+      minifyEnabled false
+      if (System.getenv('UNIDI_RELEASE_KEYSTORE')) signingConfig signingConfigs.release
+    }
+  }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+  implementation 'com.google.zxing:core:3.5.3'
+  implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+  implementation 'androidx.media3:media3-exoplayer:1.8.0'
+  // Upstream RTSP AAR with only RtpOpusReader.class removed; replacement is compiled from source.
+  implementation files('libs/media3-exoplayer-rtsp-1.8.0-doorglance.aar')
+  implementation 'androidx.media3:media3-ui:1.8.0'
+  implementation 'androidx.media3:media3-datasource-okhttp:1.8.0'
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation 'org.json:json:20250517'
+}
