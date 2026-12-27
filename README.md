@@ -4,7 +4,9 @@
 
 DoorGlance is an independent Android doorbell client for UniFi Protect. Receive a doorbell call with live video on your phone, including the lock screen where Android allows it, and optionally talk to your visitor. DoorGlance is not affiliated with Ubiquiti.
 
-> **This release supports direct local Wi-Fi access only. External access (mobile data / away from home) will be added in a future release. No additional gateway server is required for local use.**
+> **This release supports direct local Wi-Fi access only. External access (mobile data / away from home) will be added in a future release. No additional gateway server is required for local use.
+
+**Optional server:** the standalone [DoorGlance-server](https://github.com/Vattun/DoorGlance-server) repository contains the gateway source, Proxmox LXC installer, Docker distribution and server documentation. The current Android release remains Wi-Fi-only.**
 
 ## Requirements
 
