@@ -4,10 +4,13 @@ DoorGlance brings your UniFi Protect doorbell video directly to your Android loc
 **This release supports direct local Wi-Fi access only. External access (mobile data / away from home) will be added in a future release.**
 
 ## Requirements
-- Android 14 (API 34) or newer. Target SDK: Android 16 (API 36).
-- A UniFi OS console with Protect and a compatible adopted doorbell that supports event notifications, RTSPS video and, for two-way audio, the Protect talkback endpoint.
-- Your phone connected to a trusted Wi-Fi network that can reach the console and the doorbell talkback endpoint.
-- A local Protect integration API key, the verified controller TLS certificate SHA-256 fingerprint and the doorbell's network address (for validating the talkback destination).
+- Device with:
+  * Android 14 (API 34) or newer. Target SDK: Android 16 (API 36).
+  * local network (LAN/WiFi) access to doorbell & UniFi controller.
+- UniFi controller with Protect application.
+- UniFi Protect doorbell that supports:
+  * event notifications,
+  * RTSPS video.
 
 The application needs no Internet-facing port forwarding. **Do not expose Protect's API, RTSP(S) or camera audio ports to the Internet.** The app's local connection may work over other trusted routed networks, but remote access is not supported or tested in this release.
 
